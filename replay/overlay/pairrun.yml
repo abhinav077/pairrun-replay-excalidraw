@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/abhinav077/pairrun/main/schema/pairrun.schema.json
+#
+# pairrun's settings: https://github.com/abhinav077/pairrun#readme
+#
+# Replay overlay for excalidraw (excalidraw.com's app). Pure front end: no
+# database, no login. Every flow starts with the same 2,000-element drawing in
+# localStorage (perf/scene.mjs, a seeded generator), so both sides get the
+# same data.
+version: 1
+
+app:
+  # yarn 1 or pnpm, whichever the commit pins (the project moved to pnpm mid-window).
+  build: bash perf/build.sh
+  # A tiny static server for the production build (no dev server, no extra dependency).
+  start: node perf/serve.mjs excalidraw-app/build # listens on $PORT
+  ready: /
+
+flows:
+  - perf/large-scene.spec.ts
+  - perf/select-move-undo.spec.ts
+  - perf/pan-zoom-menu.spec.ts
+
+# Warn-only. Fonts come from a CDN that pairrun blocks (the same on both sides);
+# the app falls back to its own copies.
+blocking: off
