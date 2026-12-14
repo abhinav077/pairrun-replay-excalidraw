@@ -1,0 +1,105 @@
+pr13055	13055	480f87bf28e4c5838c547d16598a1b0ff160c69d	a97628b79786b2c42dd044c5bcb587a1edc72960	fix(editor): raise the element version when switching back to an earlier linear type
+pr13054	13054	df5d5cb9b1b01da287f166c7bd2aed580b5135eb	480f87bf28e4c5838c547d16598a1b0ff160c69d	feat(editor): keep the zoom menu open across selections
+pr13049	13049	0452298df5c2ad44f513f8a8bea4d600125cc479	df5d5cb9b1b01da287f166c7bd2aed580b5135eb	fix(editor): prevent deleted elements from reappearing after rebinding an arrow
+pr13051	13051	3eeb6026bc7f25884491fbadc1941aaffe0ed104	0452298df5c2ad44f513f8a8bea4d600125cc479	fix(editor): keep a click that moves slightly from dragging the selection
+pr13014	13014	a0351b808cc3c41286da8f0f0cc5e746dc7cccca	3eeb6026bc7f25884491fbadc1941aaffe0ed104	feat(app,editor): animate moves, resizes and rotations from collaborators
+pr13020	13020	0d9da45cd4662f75a024acaf31d35f4384b1df40	a0351b808cc3c41286da8f0f0cc5e746dc7cccca	fix(editor): calculate shape properties from the current selection
+pr13013	13013	1a5b7f4e99f65895865e79f2aeb9e8d73d3d9518	0d9da45cd4662f75a024acaf31d35f4384b1df40	feat(editor): fold toolbar tools by priority as the editor narrows
+pr13008	13008	8c5b32c058c9fe57c4a7bba1fdf8dcf0058764b2	1a5b7f4e99f65895865e79f2aeb9e8d73d3d9518	feat(app,editor): show the box and lasso selections a collaborator draws
+pr12998	12998	64c8fe0159b4aab334336103b588179d5fa00558	8c5b32c058c9fe57c4a7bba1fdf8dcf0058764b2	feat(app,editor): send collab updates in a smaller format where the server relays it
+pr12896	12896	fc0468688ea26a03a07a5931c2c93015a11635d1	64c8fe0159b4aab334336103b588179d5fa00558	fix(app,editor): one pace for cursors and scene changes, cached drawings for moved elements, cheaper rejoins
+pr13009	13009	02fbf77ded170d9405ca7c4b94f30c4652d8278a	fc0468688ea26a03a07a5931c2c93015a11635d1	fix(app,editor): select and copy read-only links on click, dark-mode button states
+pr12957	12957	186b44e2b8c543bfbf0460e5b8e361f36c3efb29	02fbf77ded170d9405ca7c4b94f30c4652d8278a	fix(editor): fix arrow label hitboxes over overlapping elements and related selection issues
+pr12878	12878	1052b821692f4d081e1972c82d16819b222a9a48	186b44e2b8c543bfbf0460e5b8e361f36c3efb29	feat(app,editor): smoother collab cursors with fewer pointer messages
+pr12949	12949	cf895ebf57b263d620b587c03b4320af9b5802b9	742c8509ae40fcb206978334c0b5cba1b2fff3d9	fix(packages/utils): ship usable type declarations, refuse to publish without fonts
+pr12948	12948	f50332d53b64180fa3907308a477120cf9559632	cf895ebf57b263d620b587c03b4320af9b5802b9	fix(editor): open element links on tap in the non-interactive editor
+pr12849	12849	226831368ade0e3af4946ca87c79b00a1bb10b86	f50332d53b64180fa3907308a477120cf9559632	feat(editor): ellipse arcs (pie wedges)
+pr12920	12920	ea1f017c1e374a7207c2bd8083a4d1dfa102b2e3	226831368ade0e3af4946ca87c79b00a1bb10b86	fix(editor): keep the selection when a long-press opens the context menu
+pr12918	12918	d5e555a3bf6533cc652f6b5e53d68a399968bbf5	ea1f017c1e374a7207c2bd8083a4d1dfa102b2e3	refactor(editor): move the context menu logic out of App.tsx
+pr12914	12914	c22fb7990998bc16cc5643b5e91f071032e25fb2	d5e555a3bf6533cc652f6b5e53d68a399968bbf5	feat(editor): redesign the context menu with submenus and icons
+pr12883	12883	feeacb2e4417da002efa5eb74caad858514182e1	c22fb7990998bc16cc5643b5e91f071032e25fb2	fix(editor): detect pasted CSV with quoted cells as a chart
+pr12893	12893	55f85911b7c4d6c41a8e3db745026cf6a569de22	feeacb2e4417da002efa5eb74caad858514182e1	test(repo): skip nested worktrees and speed up tests that render the editor
+pr12562	12562	b368c3bb37b29b7dcd583c6daf4e186eb3cb6053	55f85911b7c4d6c41a8e3db745026cf6a569de22	fix(editor): route elbow arrows after their bound elements in multi-element resize and rotate
+pr12892	12892	4ad1c828a43f06a0526ac9c72d8a07031bce9891	b368c3bb37b29b7dcd583c6daf4e186eb3cb6053	fix(editor): remove white border around the user list pill in dark mode
+pr12882	12882	d9c9e1cedb295af1f2357394464c486fd66be23f	4ad1c828a43f06a0526ac9c72d8a07031bce9891	feat(editor): show recently used commands that fit the selection in the command palette
+pr12837	12837	597a2c8fcbfba4f99d3a4d3b0758c663eb18657c	d9c9e1cedb295af1f2357394464c486fd66be23f	feat(editor): command palette fixes + more commands
+pr12868	12868	4372494df0805507ec302026cdc69ae76b9304dc	597a2c8fcbfba4f99d3a4d3b0758c663eb18657c	fix(editor): retry Mermaid chunks that fail to load before asking for a reload
+pr12852	12852	6515c7d22aae3a65a3d2906e35896a0e7ad61672	4372494df0805507ec302026cdc69ae76b9304dc	feat(editor): offer the display's pixel scale and show output size in image export
+pr12836	12836	b03c3bb2c6ca1022b3149cd7fc39071fdbe8ccf1	6515c7d22aae3a65a3d2906e35896a0e7ad61672	fix(editor): keep toggled commands as last used in command palette
+pr12832	12832	548eff0c3dedbee7a1839f66940098e65d9446a2	b03c3bb2c6ca1022b3149cd7fc39071fdbe8ccf1	chore(packages/excalidraw): vendor roughjs as @excalidraw/sloppy
+pr11787	11787	c2fe379867cca5c275efa78a443b20fdcf02af0d	548eff0c3dedbee7a1839f66940098e65d9446a2	feat(packages/excalidraw): [ui] rewrite ui regions
+pr12797	12797	9eb7bb7aa89429b2463ac767bae505553d48603d	c2fe379867cca5c275efa78a443b20fdcf02af0d	chore(repo): don't install package versions younger than 7 days
+pr12794	12794	30a4c631a5e4ffc1c1f9dab6a54b6dca495bc676	9eb7bb7aa89429b2463ac767bae505553d48603d	fix(repo): keep the bundle stats' file names the same across builds
+pr12655	12655	ea74995af2260a06eae269a4fc814d7b574dbd71	30a4c631a5e4ffc1c1f9dab6a54b6dca495bc676	chore(repo): Move to pnpm
+pr11601	11601	4a12effe9a774816dcdaf2cd9d40adf3c246c9b5	ea74995af2260a06eae269a4fc814d7b574dbd71	feat(packages/excalidraw): Extended fonts support
+pr12768	12768	a0d99e7191a5a0c6c08268c7a3742a36bb5c0fe6	4a12effe9a774816dcdaf2cd9d40adf3c246c9b5	feat(editor): inside-bind elbow arrows started inside enclosing shapes
+pr12652	12652	f4e5226a3d84d51758e5967c23674f3671c11ea5	a0d99e7191a5a0c6c08268c7a3742a36bb5c0fe6	feat(editor): Elbow arrow inline binding on Alt
+pr12755	12755	aac07cad0996d8ea96a202a21f4d679b1d90f2a4	f4e5226a3d84d51758e5967c23674f3671c11ea5	fix(editor): memory leak when embedding fonts in an SVG export
+pr12742	12742	b55c9ee92e0cb81429041871d57fbbf10d1b443a	dabd83c4aa6b9e42d0dd0a42be62200eb8e3cce9	fix(editor): keep the split-paste preference in the app state, not in localStorage
+pr12737	12737	5681e7d8be319092b13979e947afe632d5a4a525	b55c9ee92e0cb81429041871d57fbbf10d1b443a	feat(editor): remember pasting multiline text split into lines
+pr12735	12735	eaa7fa32a6645ae9da57eda548e838d0e2a024a1	5681e7d8be319092b13979e947afe632d5a4a525	revert(app): restore simple eplus banner
+pr12712	12712	542ad76fa6968b370a48de4ed2491a5b308cdbc0	eaa7fa32a6645ae9da57eda548e838d0e2a024a1	feat(editor): paste multiline text as a single element, with a toast to split it into lines
+pr12718	12718	9c2e462ec23e54c4cf0493328840d6a27191c674	542ad76fa6968b370a48de4ed2491a5b308cdbc0	fix(editor): keep group intact when dragging a member within the same frame
+pr12700	12700	2c3dcc06ec807e81ab9437eceb1a8f7a3c590743	9c2e462ec23e54c4cf0493328840d6a27191c674	fix(packages/excalidraw): preserve color picker focus in secondary documents
+pr12692	12692	091bc0e9d86fef5727c3f4d148a73e441b064ed1	2c3dcc06ec807e81ab9437eceb1a8f7a3c590743	fix(editor): prevent frame-drag lag when selecting large groups
+pr12070	12070	9fbd8468f2719374b0817cdd46b1c51c66757605	091bc0e9d86fef5727c3f4d148a73e441b064ed1	chore(editor): Update translations from Crowdin
+pr12688	12688	894589f39979ef567c46962f32f4cf6ab8b1f926	9fbd8468f2719374b0817cdd46b1c51c66757605	fix(editor): tear down an open text editor when the app unmounts
+pr12675	12675	d732d4f3d50e6ac092ec6e86a4e04a40546a9395	894589f39979ef567c46962f32f4cf6ab8b1f926	feat(editor): keep editing text when the window loses focus
+pr12672	12672	9fbeaed54aaad8dc06d32ba176a9bc20fb827109	d732d4f3d50e6ac092ec6e86a4e04a40546a9395	fix(editor): text auto-resize follow-ups
+pr12664	12664	680f58ccfdaa1ae5b7f606ad4568f6df46acacb5	9fbeaed54aaad8dc06d32ba176a9bc20fb827109	feat(app): rotate promo banner messages per editor load
+pr12654	12654	c0a0ca348faa273c768de839a22df113f997c095	680f58ccfdaa1ae5b7f606ad4568f6df46acacb5	feat(app): return 404 for unknown paths
+pr12646	12646	82190fb28f58070b34b4017e70c0e2e83701a8e3	c0a0ca348faa273c768de839a22df113f997c095	feat(editor): pick the flowchart Alt+arrow target by a single distance score
+pr12638	12638	9e9621b873c695e08d87ad7e1358306496d11aaf	82190fb28f58070b34b4017e70c0e2e83701a8e3	feat(editor): `w` wrap tweaks: frame what's inside the selection, keep unbound containers
+pr12634	12634	3a317b55f508815d10a4c12acca99df30f026521	9e9621b873c695e08d87ad7e1358306496d11aaf	feat(editor): text auto-resize: resize from the editor, Alt+W toggle, wider wrap when zoomed out
+pr12623	12623	01dc5ec62e54e2b7868b8a527a1d293d8e3cc516	3a317b55f508815d10a4c12acca99df30f026521	fix(editor): stop centered text lines jittering while typing
+pr12622	12622	82d5847e57dcb6fb5982833ea9ec2137fe0b2bd5	01dc5ec62e54e2b7868b8a527a1d293d8e3cc516	feat(editor): anchor keyboard zoom on the caret while editing text
+pr12606	12606	609f0f2fff1998e5008da17f0b4d6cf731c10289	82d5847e57dcb6fb5982833ea9ec2137fe0b2bd5	feat(editor): ui.disabled.minimap; zoom buttons without the minimap toggle
+pr12489	12489	1440f2d2f84af0d5e19df4d94653200a6064f1ed	609f0f2fff1998e5008da17f0b4d6cf731c10289	perf(editor): avoid redundant canvas transforms for cached elements
+pr12605	12605	701b901a0f1ba3d0b390d9cdf63d112e25abac4b	1440f2d2f84af0d5e19df4d94653200a6064f1ed	feat(editor): minimap + zoom menu
+pr12559	12559	0c9b449be68a652114e7c59ca98483cdd2d71cef	701b901a0f1ba3d0b390d9cdf63d112e25abac4b	docs(repo): redirect the bare docs.excalidraw.com root too
+pr12537	12537	7ded689cad49331167e29fd88b38f38d3736d576	0c9b449be68a652114e7c59ca98483cdd2d71cef	docs(repo): redirect docs.excalidraw.com to plus.excalidraw.com/docs/sdk
+pr12535	12535	dd2f8fc32b92cbf56f4abee6a0cf3b14681b4b55	7ded689cad49331167e29fd88b38f38d3736d576	feat(editor): bump mermaid-to-excalidraw to 3.6.0 (elbow flowcharts, Gantt, quadrant charts, timelines)
+pr12516	12516	8bcdca4526867433f99fdfcb55a063668db0c9dc	dd2f8fc32b92cbf56f4abee6a0cf3b14681b4b55	fix(editor): don't clip arrows to their frames
+pr12510	12510	2610ebae0cbd26d8148e70f6144cacbb81e8b156	8bcdca4526867433f99fdfcb55a063668db0c9dc	fix(editor): ignore deleted elements when inserting frame children
+pr12502	12502	a758e93d6a03e9f995973703cb886850a398a6d3	2610ebae0cbd26d8148e70f6144cacbb81e8b156	feat(editor): Alt+arrows move to the flowchart node that's visually next
+pr12500	12500	b99a49dbebd25fbf85ad9ae33c9e361a16d5a39e	a758e93d6a03e9f995973703cb886850a398a6d3	fix(editor): restore centered flowchart node creation
+pr12481	12481	e7b534668a60add7f725531f3c9abf32508c7b4e	b99a49dbebd25fbf85ad9ae33c9e361a16d5a39e	perf(editor): load Mermaid diagram code per diagram type (mermaid-to-excalidraw 3.1)
+pr12484	12484	14bb42edee3d6fee6be264e3ee78670b3b9cee79	e7b534668a60add7f725531f3c9abf32508c7b4e	ci(repo): measure each master commit against the one before it
+pr12480	12480	c711e80ec55b3d3713ce0e796540d16c401b2fbe	14bb42edee3d6fee6be264e3ee78670b3b9cee79	feat(editor): lay Mermaid diagrams out with Pele (mermaid-to-excalidraw v3)
+pr12458	12458	808d068e18266ff9311809c23c19261fa0eb1014	c711e80ec55b3d3713ce0e796540d16c401b2fbe	fix(editor): route elbow arrows with a single corner where one fits
+pr12425	12425	95307fa136a3e190f73c7af4626e86d6e41c2eb6	808d068e18266ff9311809c23c19261fa0eb1014	fix(packages/excalidraw): update arrow binding on skeleton transform
+pr12471	12471	cdc181c82afac02174a8ea6a0448258770a4d380	95307fa136a3e190f73c7af4626e86d6e41c2eb6	fix(packages/excalidraw): export PNGs from a CPU-backed canvas
+pr12469	12469	b7de45e88111f5680ae4bb3c3f3541c7d3b279fe	4eb1e648aa7848c9aa667c1ec5452a5088da0370	ci(repo): track bundle size and performance of master builds
+pr12439	12439	1d4dc2c0e6e476911d0760e9c3cf3694f2d43384	b7de45e88111f5680ae4bb3c3f3541c7d3b279fe	feat(editor): fit arrowheads to short last segments & fill them along their outline
+pr12274	12274	6f0a4d19b577e781ee5491d6cb89799b3fba7ee8	1d4dc2c0e6e476911d0760e9c3cf3694f2d43384	feat(editor): Lazy load and don't precache Firebase, lazy load mermaid
+pr11970	11970	bee01e3a12812c930109aa91242658709480bbf3	6f0a4d19b577e781ee5491d6cb89799b3fba7ee8	fix(editor): recognize Firefox/legacy WebKit quota errors in isQuotaExceededError
+pr12374	12374	a3fdf471eefc6552b64736427ba3e00535b9cdc4	bee01e3a12812c930109aa91242658709480bbf3	fix(packages/excalidraw): load export fonts into a worker's font set, warn without one
+pr12373	12373	d3a9c2a195182bf65b526ccb7a19de96f4bdfdb3	a3fdf471eefc6552b64736427ba3e00535b9cdc4	feat(editor): support Instagram embeds
+pr11997	11997	e1b7aacb356a492aa1e0fc6eb57b8896124027f0	d3a9c2a195182bf65b526ccb7a19de96f4bdfdb3	fix(packages/excalidraw): complete cross-document runtime ownership
+pr12347	12347	4c37956ba5f04ec342a9d9d5891a38f22c5b7b4e	e1b7aacb356a492aa1e0fc6eb57b8896124027f0	feat(packages/excalidraw): replace the export functions with `exportScene`
+pr12033	12033	541653c7c9d587d463a47daacff9fb30e45a52e7	4c37956ba5f04ec342a9d9d5891a38f22c5b7b4e	fix(editor): detect line height from the migrated font props on restore
+pr12270	12270	4f310b799613d6b506a40e9334f40f941001f425	541653c7c9d587d463a47daacff9fb30e45a52e7	fix(editor): frame membership, clipping and cut fixes
+pr12269	12269	704db6803c4371fa59e06030f1ca4323ed580386	4f310b799613d6b506a40e9334f40f941001f425	feat(app): restyle Excalidraw+ upgrade button as stacked trial CTA
+pr12264	12264	2df993fb397dd6d64625908c9c10337727617f6f	704db6803c4371fa59e06030f1ca4323ed580386	feat(editor): `w` to wrap/unwrap selection
+pr12262	12262	ef53e5417b2df6b2b8663e385bb8b9a39fea8428	2df993fb397dd6d64625908c9c10337727617f6f	fix(editor): resizing text by a corner follows the cursor on the axis it grows most
+pr12260	12260	e65eca999e071503efb893d3379a29fb96ff37c4	ef53e5417b2df6b2b8663e385bb8b9a39fea8428	feat(editor): crop editor modifiers as resizing, and double-click a handle to uncrop
+pr12258	12258	4c00f31ddcc20086bac1020428819fe0b9a30bce	e65eca999e071503efb893d3379a29fb96ff37c4	refactor(editor): app.selection, and the rest of the selection tool out of App
+pr12246	12246	2559257bb2bcf7f6b8815d6796ba2fd65d8f2b98	4c00f31ddcc20086bac1020428819fe0b9a30bce	feat(editor): autoplay Google Drive videos when the embed is activated
+pr12244	12244	53973c3a423fbd75a4ce68107786b4fcb90e4968	2559257bb2bcf7f6b8815d6796ba2fd65d8f2b98	fix(editor): pan once and keep editing on a wheel-button drag over the text editor
+pr12237	12237	ed10ac7dca7e40f3f4a31269b4bfba980d0db41e	53973c3a423fbd75a4ce68107786b4fcb90e4968	feat(editor): alt-click to cycle the selection through overlapping elements
+pr12219	12219	9ba66ed9b5bfbd4ca5bdfa23859cc48fedca5ac3	ed10ac7dca7e40f3f4a31269b4bfba980d0db41e	feat(editor): alt-drag the text being edited to duplicate it
+pr12189	12189	1919728724a1b71af73cb7e6d2d1a418a1415b1c	9ba66ed9b5bfbd4ca5bdfa23859cc48fedca5ac3	feat(editor): auto increment numbers/lists on duplicate
+pr12210	12210	35e854ecf7a1ace3467922965ce07ec1a6f0ea54	1919728724a1b71af73cb7e6d2d1a418a1415b1c	fix(editor): reach text containers below transparent ones
+pr12204	12204	5a406e51875157bece389b9bc92d41ff241d5f3d	35e854ecf7a1ace3467922965ce07ec1a6f0ea54	feat(app): label E+ banner Upgrade / Sign in
+pr12186	12186	e283f724c89a3aaa027b330fa0460ad4e0e4625b	5a406e51875157bece389b9bc92d41ff241d5f3d	fix(app): correct typo in Mermaid input placeholder
+pr12197	12197	39478830637a8f234ec6032bcaa1616ed730a5de	e283f724c89a3aaa027b330fa0460ad4e0e4625b	refactor(editor): move the clipboard out of App into AppClipboard (app.clipboard)
+pr12195	12195	3d056dbc8a552cf4e66a65e60da93e8e950bde27	39478830637a8f234ec6032bcaa1616ed730a5de	refactor(editor): move text editing out of App into AppText (app.text)
+pr12192	12192	2d3707b816100ee2734bae2b9efc3f7641ab427b	3d056dbc8a552cf4e66a65e60da93e8e950bde27	feat(editor): wrap text at 800 and keep it clear of the side panels
+pr12187	12187	834e5af631efcde85450b13dd0c926ae7ea450ef	2d3707b816100ee2734bae2b9efc3f7641ab427b	feat(editor): add showHints to command palette
+pr12188	12188	438d89861f53d8a90ad566113ecac1b83761098f	834e5af631efcde85450b13dd0c926ae7ea450ef	fix(editor): follow-ups to zen mode polish & delayed tooltips
+pr12184	12184	74423812ec597e0e33cbe5032011fead2312e7b4	02fc9f35057ba2b700aaa1915e66b74725b973a1	fix(packages/excalidraw): setViewport stops following a collaborator
+aa1	-	a97628b79786b2c42dd044c5bcb587a1edc72960	a97628b79786b2c42dd044c5bcb587a1edc72960	A/A: the newest merged commit against itself
+aa2	-	a97628b79786b2c42dd044c5bcb587a1edc72960	a97628b79786b2c42dd044c5bcb587a1edc72960	A/A: the newest merged commit against itself
+aa3	-	a97628b79786b2c42dd044c5bcb587a1edc72960	a97628b79786b2c42dd044c5bcb587a1edc72960	A/A: the newest merged commit against itself
+aa4	-	a97628b79786b2c42dd044c5bcb587a1edc72960	a97628b79786b2c42dd044c5bcb587a1edc72960	A/A: the newest merged commit against itself
+aa5	-	a97628b79786b2c42dd044c5bcb587a1edc72960	a97628b79786b2c42dd044c5bcb587a1edc72960	A/A: the newest merged commit against itself
