@@ -8,8 +8,8 @@
   "outcome": "pass",
   "exitCode": "0",
   "mode": "full",
-  "cpu": "AMD EPYC 9V45 96-Core Processor",
-  "run": "49399489835",
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "run": "49401825963",
   "attempt": "1",
-  "finished": "2026-12-14T21:49:57Z"
+  "finished": "2026-12-14T22:02:26Z"
 }
