@@ -1,0 +1,15 @@
+{
+  "id": "pr12896-v112",
+  "pr": "12896",
+  "base": "fc0468688ea26a03a07a5931c2c93015a11635d1",
+  "merged": "64c8fe0159b4aab334336103b588179d5fa00558",
+  "b": "0c03a6e902fcc2c0d6cff46d1532d4375189ddcd",
+  "p": "2b8dd2e5c40348fcb8c6585f362a636f64d41552",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "run": "49488079161",
+  "attempt": "1",
+  "finished": "2026-12-15T07:48:41Z"
+}

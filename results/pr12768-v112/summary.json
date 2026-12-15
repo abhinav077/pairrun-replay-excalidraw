@@ -1,0 +1,15 @@
+{
+  "id": "pr12768-v112",
+  "pr": "12768",
+  "base": "a0d99e7191a5a0c6c08268c7a3742a36bb5c0fe6",
+  "merged": "4a12effe9a774816dcdaf2cd9d40adf3c246c9b5",
+  "b": "7513aa74cc591cff5f164712dfea70d9e32423ff",
+  "p": "f0c791eaea4303743c24d269bd699167bc6b626a",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+  "run": "49488079161",
+  "attempt": "1",
+  "finished": "2026-12-15T08:32:51Z"
+}
